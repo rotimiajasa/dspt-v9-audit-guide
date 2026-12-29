@@ -12,7 +12,7 @@ For each of the 49 contributing outcomes it gives:
 - questions to ask in interviews
 - the warning signs to flag
 
-It also covers the nine national policy requirements, the audit scope, and how the overall risk rating and confidence level are decided. Progress and notes are saved in your own browser only.
+It also covers the six national policy requirements, the audit scope, and how the overall risk rating and confidence level are decided. Progress and notes are saved in your own browser only.
 
 ## Where the content comes from
 
